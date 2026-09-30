@@ -55,13 +55,13 @@
 }
 
 .dropdownMenuClosed {
-
+    max-height: 0px;
     justify-content: stretch;
     overflow: hidden;
     transform: scaleY(0);
     transform-origin: top;
     opacity: 0;
-    transition: .5s;
+    transition: .25s;
     width: 50%;
 }
 
@@ -76,7 +76,7 @@
     border-bottom-left-radius: 20.5px;
     padding-bottom: 5px;
     padding-top: 5px;
-    transition: .5s;
+    transition: .25s;
 }
 
 .dropdownMenuTop {
